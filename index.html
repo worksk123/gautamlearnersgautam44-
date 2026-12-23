@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gautam Stock Learner</title>
+<meta name="description" content="Share market ki basics seekhein, simple Hindi aur English mein.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d2f86'/%3E%3Cpath d='M16 4v24' stroke='%23fff' stroke-width='2'/%3E%3Crect x='11' y='9' width='10' height='13' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Mukta:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d2f86;--rule:#e3edf8;--margin:#e2574c;--text:#25304f;--up:#16804f;--mark:#ffe45c;--line:30px}
+*{box-sizing:border-box;margin:0}
+body{min-height:100svh;color:var(--text);font:500 16px/1.4 Mukta,system-ui,sans-serif;background:#e6edf5;display:grid;place-items:center}
+main{position:relative;width:100%;max-width:460px;min-height:100svh;padding:20px 18px 14px 50px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;
+background:linear-gradient(90deg,transparent 35px,var(--margin) 35px 37px,transparent 37px),repeating-linear-gradient(#fff 0 calc(var(--line) - 1px),var(--rule) calc(var(--line) - 1px) var(--line))}
+.label{background:#fff;border:2px solid var(--ink);border-radius:6px;padding:10px 14px 8px;outline:1px solid var(--ink);outline-offset:-7px}
+.label p,.label .row{display:flex;gap:8px;align-items:baseline;border-bottom:1px dotted var(--ink);font-size:13px;margin:2px 4px;color:#4d587a}
+main{min-height:100svh}.label h1,.label b{font:700 24px/1.35 Kalam,cursive;color:var(--ink)}.label b{font-size:18px;font-weight:400}
+.tag{font:700 21px/1.4 Kalam,cursive;color:var(--ink)}
+.tag mark{background:linear-gradient(transparent 45%,var(--mark) 45% 90%,transparent 90%);color:inherit}
+.tag small{display:block;font:500 15px/1.4 Mukta,sans-serif;color:var(--text)}
+button{position:relative;overflow:hidden;width:100%;min-height:60px;border:0;border-radius:10px;background:var(--ink);color:#fff;font:700 19px/1.2 Mukta,sans-serif;cursor:pointer;box-shadow:0 5px 0 #111d59;animation:beat 1.8s ease-in-out infinite}
+button::after{content:"";position:absolute;inset:0 auto 0 -40%;width:30%;background:#ffffff55;transform:skewX(-20deg);animation:shine 2.6s infinite}
+button:active{transform:translateY(3px);box-shadow:0 2px 0 #111d59}button:focus-visible{outline:3px solid var(--margin);outline-offset:4px}
+button span{display:block;font-size:14px;font-weight:500}
+#msg{min-height:20px;margin-top:9px;font-size:14px;text-align:center}
+@keyframes beat{50%{box-shadow:0 5px 0 #111d59,0 0 0 7px #ffe45cb0}}@keyframes shine{60%,to{left:120%}}
+svg{display:block;width:100%;height:auto;max-height:185px}
+svg text{font:400 15px Kalam,cursive;fill:var(--ink)}svg .hi{font:500 12px Mukta,sans-serif;fill:var(--text)}
+.pen{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-dasharray:90;animation:draw 1.2s both ease-out}
+@keyframes draw{from{stroke-dashoffset:90}to{stroke-dashoffset:0}}
+ul{list-style:none;padding:0}li{display:flex;gap:9px;padding:2px 0;font-size:15.5px}li::before{content:"✓";font:700 18px/1.2 Kalam,cursive;color:var(--up)}
+footer{font-size:12.5px;line-height:1.4;color:#4d587a}footer a{color:var(--ink)}
+@media(min-width:520px){main{min-height:min(100svh,820px);box-shadow:0 10px 40px #1d2f8626}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation:none!important}}
+</style>
+</head>
+<body>
+<main>
+<div class="label"><div class="row">Name <h1>Gautam Stock Learner</h1></div><p>Subject <b>Share Market Basics</b></p></div>
+<p class="tag">Trade karne se pehle, <mark>chart padhna seekhein</mark><small>Learn to read the chart before you trade</small></p>
+<div><button id="join">Request to Join Channel<span>(Telegram channel se judein)</span></button><p id="msg" role="status"></p></div>
+<figure><svg viewBox="0 0 340 190" role="img" aria-label="Ek green candle ke char hisse: High, Close, Open aur Low">
+<path d="M170 14V176" stroke="#16804f" stroke-width="3"/><rect x="146" y="52" width="48" height="84" rx="2" fill="#16804f"/>
+<path class="pen" d="M178 16C200 12 212 16 226 22"/><path class="pen" d="M200 54C212 54 218 58 226 64"/><path class="pen" d="M140 134C128 134 122 130 112 126"/><path class="pen" d="M162 174C140 178 126 176 112 172"/>
+<text x="232" y="26">High</text><text class="hi" x="232" y="42">sabse zyada daam</text>
+<text x="232" y="70">Close</text><text class="hi" x="232" y="86">band hone ka daam</text>
+<text x="106" y="124" text-anchor="end">Open</text><text class="hi" x="106" y="140" text-anchor="end">khulne ka daam</text>
+<text x="106" y="168" text-anchor="end">Low</text><text class="hi" x="106" y="184" text-anchor="end">sabse kam daam</text></svg></figure>
+<ul><li>Candlestick aur chart padhna</li><li>Support aur resistance samajhna</li><li>Risk aur stop loss ki basics</li></ul>
+<footer>Sirf education ke liye. Koi buy/sell tip ya return ki guarantee nahi. Share market mein paisa doobne ka risk hota hai.<br>Ads managed by <a href="https://t.me/srsagency" rel="noopener">SRS Tech Agency</a></footer>
+</main>
+<script>
+// TEMPORARY TEST VALUES: ad chalane se pehle badlein
+const PIXEL_ID="2927954824241649", TELEGRAM_LINK="https://t.me/+o4xO_e1PsmM1OWE9";
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init',PIXEL_ID);fbq('track','PageView');
+// Button par koi Lead event nahi: Lead server se tab jata hai jab asli join request aati hai (_worker.js)
+const c=n=>(document.cookie.match('(?:^|; )'+n+'=([^;]*)')||[])[1],btn=document.getElementById('join'),msg=document.getElementById('msg');
+const store={get(){try{return localStorage.getItem('v')}catch(e){return null}},set(v){try{localStorage.setItem('v',v)}catch(e){}}};
+btn.onclick=async()=>{btn.disabled=true;msg.textContent='Telegram khul raha hai...';let link=TELEGRAM_LINK;
+try{const r=await fetch('/api/link',{method:'POST',signal:AbortSignal.timeout(4000),headers:{'content-type':'application/json'},body:JSON.stringify({vid:store.get(),fbclid:new URLSearchParams(location.search).get('fbclid'),fbc:c('_fbc'),fbp:c('_fbp')})});const d=await r.json();if(d.link)link=d.link;if(d.vid)store.set(d.vid)}catch(e){}
+location.href=link;setTimeout(()=>{btn.disabled=false;msg.textContent=''},1500)};
+</script>
+</body></html>
